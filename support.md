@@ -18,11 +18,13 @@ Need help with AntiStress? Write to **mukashi.dev@gmail.com** and we'll get back
 
 **How do I learn what to do in a world?** Open the world, tap its settings button, then How to play.
 
-**What is AntiStress Pro?** Bubbles is free for everyone, and so are Sleep's Rainy cabin and its Fireside and Thunderstorm mixes. Every other world can be played once, for as long as you like, and every other Sleep place and mix plays a 30-second taste and has one free night. AntiStress Pro opens them all, and each new world as it arrives: by the month, by the year or once for life. If you installed AntiStress before Pro arrived, Pond, Bubbles and Window stay yours for good.
+**What can I try for free?** Every world once, for as long as you like, and Sleep for one night with any place and mix. After that, five extra tries let you go back to any world you've tried. If you installed AntiStress before version 1.3, Bubbles stays free for you, and so do Sleep's Rainy cabin and its Fireside and Thunderstorm mixes; Sleep's other places and mixes each play a 30-second taste and have one free night.
 
-**Can my family use Pro?** Yes, Lifetime can be shared with up to five family members through Apple's Family Sharing. Subscriptions are for the person who buys them.
+**What can I buy?** Any world on its own, yours for good, with everything added to it later. Or AntiStress Pro, which opens every world and each new one as it arrives: by the month, by the year or once for life. Worlds you own count toward Lifetime and lower its price.
 
-**How do I get Pro back on a new device?** Tap the grid button, open Settings, then Restore Purchases, signed in with the Apple Account that bought it. The Pro offer has Restore too.
+**Can my family use Pro?** Yes, Lifetime can be shared with up to five family members through Apple's Family Sharing. Subscriptions and worlds bought on their own are for the person who buys them.
+
+**How do I get Pro or my worlds back on a new device?** Tap the grid button, open Settings, then Restore Purchases, signed in with the Apple Account that bought them. The Pro offer has Restore too.
 
 **How do I cancel or change my subscription?** In the app, tap the grid button, open Settings, then Manage Subscription; or go to iOS Settings → your name → Subscriptions. Cancel at least 24 hours before it renews.
 
