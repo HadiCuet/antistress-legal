@@ -1,6 +1,6 @@
 # AntiStress — Privacy Policy
 
-**Effective date:** December 7, 2026
+**Effective date:** December 8, 2026
 
 AntiStress is a collection of calm, touchable worlds for iPhone and iPad. It is built to be private: there is no account, no advertising and no tracking. To learn which worlds people enjoy and to fix problems, the app sends usage statistics and crash reports that don't identify you. This policy explains the little data the app handles, why, and the choices you have.
 
@@ -22,8 +22,8 @@ The app keeps a few things on your device so it works the way you left it. If yo
 - **Sleep's nights:** the place Sleep opens on, tonight's or last night's place and how long it played, and the stars your nights have earned, for "Last night" and the Lock Screen widget. This is kept in your device's keychain, where the widget can read it.
 - **Pictures of the worlds:** small pictures of each world for the Worlds gallery, kept in the app's cache.
 - **First launch:** whether you have seen the welcome pages, and the world suggested by your answers to "What brings you here?" until you open a world. The answers themselves are not kept.
-- **App bookkeeping:** which guides you have seen.
-- **AntiStress Pro:** which worlds have had their free visit, when Sleep's free night was, and how many extra tries are left. This is kept in your device's keychain, so deleting and reinstalling the app doesn't reset it. The app also remembers whether it found Pro, and which worlds you bought, the last time it checked, so your worlds open straight away.
+- **App bookkeeping:** which guides you have seen, and the day the AntiStress Pro offer last opened as the app started.
+- **AntiStress Pro:** which worlds have had their free visit, when Sleep's free night was, how many extra tries are left, and the day of the last free try. This is kept in your device's keychain, so deleting and reinstalling the app doesn't reset it. The app also remembers whether it found Pro, and which worlds you bought, the last time it checked, so your worlds open straight away.
 
 Roll, Leaves, Bubble Wrap and Window read your device's motion, for example to roll the ball or move the leaves as you tilt. The motion is used as it happens and is never stored or sent.
 
@@ -42,7 +42,7 @@ When you buy Pro or a world, the usage statistics below note what was bought (a 
 - **How the app is used:** which worlds and screens you open and for how long; where a world was opened from (the gallery, the widget, Siri or a notification); when a Breathe session starts and finishes, and its length; when you take or save a picture with "Save this moment"; when the sleep timer starts, and its length; when music or a podcast from another app first plays under a world; when you add one of your own sounds, and its length in minutes (never the file or its name).
 - **Your first launch:** which welcome pages you see, whether you finish or skip them, and the answers you tick on "What brings you here?" (such as better sleep or anxious moments); your answer to the reminder offered on first launch and to the notification permission request.
 - **Your choices:** the options you pick, such as Sound, Haptics, the daily reminder, News, and each world's scene, style, ground or photo setting (never the photo itself).
-- **AntiStress Pro:** when a world's free visit or a free night in Sleep starts, and whether an extra try started it; when the AntiStress Pro offer or a world's offer opens and closes, what was chosen in it, and where it was opened from (such as the gallery or a Sleep place); what was bought (a plan, Lifetime at a lower price, or a world) and whether it began with a free trial; whether Restore found a purchase; and when the app asks for a rating.
+- **AntiStress Pro:** when a world's free visit or a free night in Sleep starts, and whether an extra try or the day's free try started it; when a try is given back; when the AntiStress Pro offer or a world's offer opens and closes, what was chosen in it, and where it was opened from (such as the gallery or a Sleep place); what was bought (a plan, Lifetime at a lower price, or a world) and whether it began with a free trial; whether Restore found a purchase; and when the app asks for a rating.
 - **We never send** your Breathe check-in ratings, your calm this week, the word you type to color the bubbles, your photos or pictures, your own sounds, your nights in Sleep, your reminder time, anything about Apple Health, or anything that identifies you. We never set a user ID.
 
 ### Crash reports (Firebase Crashlytics)
@@ -100,7 +100,7 @@ No advertising or tracking SDK is included in the app, and the app never reads t
 
 ## 7. How long we keep it
 
-- **On your device:** until you delete the app, which removes everything it stored, including your photo and your sounds, except two small records in the keychain: AntiStress Pro's (used free visits, Sleep's free night and extra tries left) and Sleep's nights for the Lock Screen widget. iOS keeps those after the app is deleted; erasing the device removes them.
+- **On your device:** until you delete the app, which removes everything it stored, including your photo and your sounds, except two small records in the keychain: AntiStress Pro's (used free visits, Sleep's free night, extra tries left and the day of the last free try) and Sleep's nights for the Lock Screen widget. iOS keeps those after the app is deleted; erasing the device removes them.
 - **Usage statistics:** Google keeps the individual events for up to 14 months, then deletes them.
 - **Crash reports:** Google keeps them for 90 days.
 - **Notification topic membership:** for as long as the app is installed with notifications allowed; Google removes inactive registrations over time.
